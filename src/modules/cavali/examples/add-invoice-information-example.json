@@ -1,0 +1,85 @@
+{
+  "invoiceInformationAdditionalDetail": {
+    "invoiceInformationAdditional": [
+      {
+        "invoiceCode": {
+          "providerRuc": 10000000001,
+          "series": "QC04",
+          "numeration": 5436,
+          "authorizationNumber": "12345649",
+          "invoiceType": "01"
+        },
+        "expirationDate": "30/04/2021",
+        "department": "15",
+        "province": "01",
+        "district": "01",
+        "addressSupplier": "DIRECCION CON SOLO TEXTO",
+        "acqDepartment": "15",
+        "acqProvince": "01",
+        "acqDistrict": "01",
+        "addressAcquirer": "DIRECCION CON SOLO TEXTO",
+        "typePayment": 0,
+        "numberQuota": 1,
+        "deliverDateAcq": "13/04/2021",
+        "aceptedDate": "13/04/2021",
+        "paymentDate": "23/04/2021",
+        "netAmount": 1000.0000,
+        "otherOne": "test",
+        "otherTwo": "facturas.factrack@gmail.com",
+        "paymentDetail": {
+          "payment": [
+            {
+              "number": 2,
+              "netAmount": 500.00,
+              "paymentDate": "15/04/2021"
+            },
+            {
+              "number": 3,
+              "netAmount": 500.00,
+              "paymentDate": "15/04/2021"
+            }
+          ]
+        },
+        "additionalFieldOne": "0",
+        "additionalFieldTwo": "additionalField2"
+      },
+      {
+        "invoiceCode": {
+          "providerRuc": 10000000002,
+          "series": "QC04",
+          "numeration": 5437,
+          "authorizationNumber": "12345648",
+          "invoiceType": "01"
+        },
+        "expirationDate": "30/04/2021",
+        "department": "15",
+        "province": "01",
+        "district": "01",
+        "addressSupplier": "DIRECCION CON SOLO TEXTO",
+        "acqDepartment": "15",
+        "acqProvince": "01",
+        "acqDistrict": "01",
+        "addressAcquirer": "DIRECCION CON SOLO TEXTO",
+        "typePayment": 0,
+        "numberQuota": 1,
+        "deliverDateAcq": "13/04/2021",
+        "aceptedDate": "13/04/2021",
+        "paymentDate": "23/04/2021",
+        "netAmount": 1000.0000,
+        "otherOne": "test",
+        "otherTwo": "facturas.factrack@gmail.com",
+        "paymentDetail": {
+          "payment": [
+            {
+              "number": 2,
+              "netAmount": 500.00,
+              "paymentDate": "15/04/2021"
+            }
+          ]
+        },
+        "additionalFieldOne": "0",
+        "additionalFieldTwo": "additionalField2"
+      }
+    ]
+  }
+}

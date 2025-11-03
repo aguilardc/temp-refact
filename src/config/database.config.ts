@@ -1,0 +1,14 @@
+import { Injectable } from '@nestjs/common';
+import { MongooseModuleOptions, MongooseOptionsFactory } from '@nestjs/mongoose';
+import { ConfigService } from '@nestjs/config';
+
+@Injectable()
+export class DatabaseConfig implements MongooseOptionsFactory {
+  constructor(private configService: ConfigService) {}
+
+  createMongooseOptions(): MongooseModuleOptions {
+    return {
+      uri: this.configService.get<string>('MONGO_DB_URI'),
+    };
+  }
+}

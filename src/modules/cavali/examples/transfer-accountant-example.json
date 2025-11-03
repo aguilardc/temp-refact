@@ -1,0 +1,26 @@
+{
+  "accountingTransferDetail": {
+    "accountingTransfer": [
+      {
+        "providerRuc": 12345678901,
+        "series": "F001",
+        "numeration": 123,
+        "authorizationNumber": "AUTH001",
+        "participantDestination": 123456789,
+        "holderCode": 98765432109,
+        "invoiceType": "01",
+        "additionalFieldOne": "REF001",
+        "additionalFieldTwo": "NOTA001"
+      },
+      {
+        "providerRuc": 98765432109,
+        "series": "F002",
+        "numeration": 456,
+        "participantDestination": 987654321,
+        "invoiceType": "02",
+        "additionalFieldOne": "0",
+        "additionalFieldTwo": "NOTA002"
+      }
+    ]
+  }
+} 
